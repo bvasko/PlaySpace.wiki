@@ -1,0 +1,3 @@
+Variables - camelCased
+
+Single Quotes
